@@ -1,56 +1,424 @@
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
 <meta charset="UTF-8">
-<title>SE IT基盤調査</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>システムズエンジニアリングを支えるデジタルエンジニアリング基盤の調査</title>
 
 <style>
+
 body{
-  font-family: "Segoe UI", sans-serif;
-  margin: 0;
+    margin:0;
+    font-family:"Segoe UI","Yu Gothic",sans-serif;
+    background:#f5f7fa;
+    color:#222;
 }
 
 .slide{
-  height: 100vh;
-  padding: 80px;
-  box-sizing: border-box;
+    min-height:100vh;
+    box-sizing:border-box;
+    padding:60px;
+    background:white;
+    border-bottom:8px solid #e5e7eb;
 }
 
-h1,h2{
-  color:#005a9c;
+.title-slide{
+    background:#005A9C;
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.title-slide h1{
+    font-size:52px;
+    margin-bottom:20px;
+}
+
+.title-slide p{
+    font-size:24px;
+}
+
+h2{
+    color:#005A9C;
+    border-bottom:3px solid #005A9C;
+    padding-bottom:10px;
+}
+
+h3{
+    color:#333;
 }
 
 ul{
-  font-size:24px;
+    line-height:1.8;
+    font-size:1.1rem;
 }
+
+.box{
+    background:#f5f8fd;
+    border-left:6px solid #0078D4;
+    padding:20px;
+    margin:20px 0;
+}
+
+.flow{
+    text-align:center;
+    font-size:1.3rem;
+    line-height:2;
+    padding:20px;
+    background:#fafafa;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th{
+    background:#005A9C;
+    color:white;
+    padding:12px;
+}
+
+td{
+    border:1px solid #ccc;
+    padding:10px;
+}
+
+.highlight{
+    color:#0078D4;
+    font-weight:bold;
+}
+
 </style>
 
 </head>
+
 <body>
 
-<section class="slide">
-<h1>システムズエンジニアリングを支えるIT基盤</h1>
-<p>構成レビュー版</p>
+<section class="slide title-slide">
+<h1>システムズエンジニアリングを支える<br>デジタルエンジニアリング基盤の調査</h1>
+<p>調査結果（構成レビュー版）</p>
 </section>
 
 <section class="slide">
 <h2>調査の目的と背景</h2>
+
+<h3>背景</h3>
 <ul>
-<li>システム複雑化</li>
-<li>MBSE活用拡大</li>
-<li>デジタルスレッドの重要性</li>
+<li>システムの複雑化</li>
+<li>ソフトウェア比率の増加</li>
+<li>MBSE活用の拡大</li>
+<li>システムライフサイクル全体でのデータ活用要求の高まり</li>
+</ul>
+
+<h3>調査目的</h3>
+
+<ul>
+<li>システムズエンジニアリングを支えるデジタルエンジニアリング基盤を整理</li>
+<li>ツール導入による実現イメージを把握</li>
+<li>将来の導入構想を検討</li>
 </ul>
 </section>
 
 <section class="slide">
-<h2>システムズエンジニアリングのプロセス</h2>
+<h2>システムズエンジニアリングとは</h2>
+
 <ul>
-<li>要求分析</li>
-<li>アーキテクチャ設計</li>
-<li>詳細設計</li>
-<li>実装</li>
-<li>検証</li>
+<li>システムズエンジニアリング適用ガイドラインをもとに定義を整理</li>
+<li>Vプロセスとライフサイクルを整理</li>
+<li>システムズエンジニアリングのステークホルダーを整理</li>
+<li>システムズエンジニアの役割を整理</li>
+<li>システムズエンジニアが直面する課題を整理</li>
+<li>デジタルエンジニアリング基盤に期待される役割を整理</li>
 </ul>
+
+<div class="box">
+本調査では「システムズエンジニアを支援するための基盤」という視点で整理する。
+</div>
+
+</section>
+
+<section class="slide">
+<h2>デジタルエンジニアリングとは</h2>
+
+<div class="box">
+システムライフサイクル全体を通じて、デジタルデータを活用してシステム開発を高度化する考え方
+</div>
+
+<h3>キーワード</h3>
+
+<ul>
+<li>MBSE</li>
+<li>Digital Thread</li>
+<li>Digital Twin</li>
+<li>Single Source of Truth</li>
+</ul>
+</section>
+
+<section class="slide">
+<h2>デジタルエンジニアリング基盤の全体像</h2>
+
+<div class="flow">
+
+要求管理<br>
+↓<br>
+
+MBSE<br>
+↓<br>
+
+PLM/PDM<br>
+↓<br>
+
+シミュレーション<br>
+↓<br>
+
+DevSecOps<br>
+
+<br>
+
+↑<br>
+
+Knowledge Graph（Neo4j等）
+
+</div>
+
+<h3>期待効果</h3>
+
+<ul>
+<li>情報の一元管理</li>
+<li>デジタルスレッド実現</li>
+<li>変更影響分析の高度化</li>
+<li>ナレッジ活用促進</li>
+</ul>
+
+</section>
+
+<section class="slide">
+<h2>各基盤の役割</h2>
+
+<table>
+<tr>
+<th>基盤</th>
+<th>主な役割</th>
+</tr>
+
+<tr>
+<td>要求管理</td>
+<td>要求・変更・レビュー管理</td>
+</tr>
+
+<tr>
+<td>MBSE</td>
+<td>システム構造・振る舞いのモデル化</td>
+</tr>
+
+<tr>
+<td>PLM/PDM</td>
+<td>成果物・構成情報管理</td>
+</tr>
+
+<tr>
+<td>シミュレーション</td>
+<td>仮想環境による検証</td>
+</tr>
+
+<tr>
+<td>DevSecOps</td>
+<td>ソフトウェア開発・運用自動化</td>
+</tr>
+
+<tr>
+<td>Knowledge Graph</td>
+<td>データ間の関係性管理</td>
+</tr>
+</table>
+
+</section>
+
+<section class="slide">
+<h2>ユースケース① 要求変更影響分析</h2>
+
+<h3>課題</h3>
+<p>要求変更時に影響範囲の特定に時間がかかる</p>
+
+<h3>活用基盤</h3>
+
+<ul>
+<li>要求管理</li>
+<li>MBSE</li>
+<li>Knowledge Graph</li>
+</ul>
+
+<div class="flow">
+要求変更<br>
+↓<br>
+関連機能抽出<br>
+↓<br>
+関連モデル抽出<br>
+↓<br>
+関連試験抽出
+</div>
+
+</section>
+
+<section class="slide">
+<h2>ユースケース② 要求から試験までの追跡</h2>
+
+<div class="flow">
+要求<br>
+↓<br>
+システムモデル<br>
+↓<br>
+設計成果物<br>
+↓<br>
+試験
+</div>
+
+<ul>
+<li>トレーサビリティ向上</li>
+<li>品質向上</li>
+<li>監査対応強化</li>
+</ul>
+</section>
+
+<section class="slide">
+<h2>ユースケース③ 設計知識の再利用</h2>
+
+<div class="flow">
+過去案件<br>
+↓<br>
+知識蓄積<br>
+↓<br>
+類似案件検索<br>
+↓<br>
+設計再利用
+</div>
+
+<ul>
+<li>設計工数削減</li>
+<li>技術継承促進</li>
+</ul>
+</section>
+
+<section class="slide">
+<h2>ユースケース④ ソフトウェア連携</h2>
+
+<div class="flow">
+要求<br>
+↓<br>
+システムモデル<br>
+↓<br>
+ソフトウェア実装<br>
+↓<br>
+自動試験
+</div>
+
+<ul>
+<li>開発効率向上</li>
+<li>品質向上</li>
+</ul>
+</section>
+
+<section class="slide">
+<h2>ユースケース⑤ デジタルスレッド実現</h2>
+
+<div class="flow">
+要求<br>
+↓<br>
+モデル<br>
+↓<br>
+設計<br>
+↓<br>
+試験<br>
+↓<br>
+運用
+</div>
+
+<ul>
+<li>ライフサイクル全体の可視化</li>
+<li>意思決定の迅速化</li>
+</ul>
+</section>
+
+<section class="slide">
+<h2>主要技術・ツール動向</h2>
+
+<table>
+<tr>
+<th>領域</th>
+<th>代表ツール</th>
+</tr>
+
+<tr><td>要求管理</td><td>DOORS Next / Jama / Polarion</td></tr>
+<tr><td>MBSE</td><td>Cameo / Capella / Enterprise Architect</td></tr>
+<tr><td>PLM/PDM</td><td>Teamcenter / Windchill / 3DEXPERIENCE</td></tr>
+<tr><td>シミュレーション</td><td>MATLAB / Simcenter / Ansys</td></tr>
+<tr><td>DevSecOps</td><td>GitHub / GitLab / Azure DevOps</td></tr>
+<tr><td>Graph DB</td><td>Neo4j / Amazon Neptune</td></tr>
+</table>
+
+</section>
+
+<section class="slide">
+<h2>先進企業の取り組み</h2>
+
+<h3>航空宇宙</h3>
+<ul>
+<li>NASA</li>
+<li>Airbus</li>
+<li>Boeing</li>
+</ul>
+
+<h3>防衛</h3>
+<ul>
+<li>Lockheed Martin</li>
+<li>BAE Systems</li>
+</ul>
+
+<h3>自動車</h3>
+<ul>
+<li>Toyota</li>
+<li>BMW</li>
+<li>Volvo</li>
+</ul>
+
+</section>
+
+<section class="slide">
+<h2>デジタルエンジニアリング基盤導入ロードマップ案</h2>
+
+<table>
+<tr>
+<th>Phase</th>
+<th>内容</th>
+</tr>
+
+<tr><td>1</td><td>要求管理整備</td></tr>
+<tr><td>2</td><td>MBSE導入</td></tr>
+<tr><td>3</td><td>PLM/PDM統合</td></tr>
+<tr><td>4</td><td>デジタルスレッド構築</td></tr>
+<tr><td>5</td><td>Knowledge Graph活用</td></tr>
+</table>
+
+</section>
+
+<section class="slide">
+<h2>まとめ・今後の調査</h2>
+
+<ul>
+<li>要求管理が出発点</li>
+<li>MBSEが設計の中核</li>
+<li>デジタルスレッドが目指す姿</li>
+<li>Knowledge Graphが全体連携を支える有力技術</li>
+<li>Neo4j活用事例を継続調査</li>
+</ul>
+
 </section>
 
 </body>
