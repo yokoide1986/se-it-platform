@@ -309,5 +309,3 @@ Knowledge Graph
 ---
 
 # まとめ・今後の調査
-
-- Neo4j活用事例
